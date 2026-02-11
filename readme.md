@@ -28,9 +28,9 @@
 ---
 
 ## 📊 GitHub Stats
-<p> 
-  <img src="https://github-readme-stats.vercel.app/api?username=THEUZSN&theme=midnight-purple&show_icons=true&hide_border=false&count_private=true" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=THEUZSN&theme=midnight-purple&show_icons=true&hide_border=false&layout=compact" height="180" />
+<p align="center">
+<img src="https://github-readme-stats-fast.vercel.app/api?username=THEUZ-SN&show_icons=true&theme=tokyonight&hide_rank=true" height="180" />
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=THEUZ-SN&layout=compact&theme=tokyonight&langs_count=10" height="180"/>
 </p>
 
 ---
