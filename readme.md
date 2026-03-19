@@ -7,7 +7,7 @@
 
 ### 📝 Linguagens
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,cs,php,bash,c" />
+  <img src="https://skillicons.dev/icons?i=js,ts,cs,php,bash,c" />
 </p>
 
 ### ⚙️ Frameworks & Libraries
